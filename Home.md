@@ -9,4 +9,4 @@ and run the game:
 `mvn clean javafx:run`
 
 
-![screenshot1](https://github.com/alegithub72/checkersjavafx/blob/master/screesho_check_1.PNG)
+<img src="https://github.com/alegithub72/checkersjavafx/blob/master/screesho_check_1.PNG" width="200" height="200" />
