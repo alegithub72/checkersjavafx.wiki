@@ -1,8 +1,11 @@
 # Chekcers Invader JavaFx Game (still developing)
 The game of checkers made with Java and JavaFX, space invaders style.<br>
-Copy the `ckeckersengine`directory under `lib `in your maven local `repository`<br>
-and for run the game:
-
-`mvn pakcage`
+Install library with this command:<br><br>
+`mvn install:install-file -Dfile=./lib/checkersengine-3.2.jar -DgroupId=checkersengine -DartifactId=checkersengine -Dversion=3.2 -Dpackaging=jar`
+<br><br>
+and run the game:
+<br>
 
 `mvn clean javafx:run`
+
+
